@@ -8,7 +8,7 @@
 * It is also a wheel arrangement of steam locomotives [2-10-0 Decapod](https://en.wikipedia.org/wiki/2-10-0) 
 * In Futurerama, the [Decapodians](https://en.wikipedia.org/wiki/Zoidberg#The_Decapodians) are a race of aliens who arrived on Earth before the 31st century 
 
-Summing up, we expect the project Decapod to orchestrate multiple applicaitons in a very flexbile arrangement. 
+Summing up, we expect the project Decapod to orchestrate multiple applicaitons in a very flexbile arrangement, and become a good evolution from the current state.
 
 ## Sub Projects 
 * [Decapod-flow](https://github.com/openinfradev/decapod-flow)
