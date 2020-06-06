@@ -18,7 +18,7 @@
 _FYI, use kustomize++ because of inline value override._
 
 
-### Project Code
+### Project Repositories
 - [Decapod-flow](https://github.com/openinfradev/decapod-flow)
 - [Decapod-yaml](https://github.com/openinfradev/decapod-yaml)
 
