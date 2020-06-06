@@ -1,4 +1,4 @@
-## tacoplay 
+## TACOPLAY 
 *  https://github.com/openinfradev/tacoplay
 
 `tacoplay` is a set of ansible playbooks to selectively deploy and configure various services (platforms) developed under TACO project.
