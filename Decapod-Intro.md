@@ -5,7 +5,7 @@
 
 ### Name History 
 * DECAPOD orginally comes from [Decapoda](https://en.wikipedia.org/wiki/Decapoda)
-* It also means a certain wheel arrangement (two leading wheels + 10 powered wheels) of a Steam Train
+* It is also a wheel arrangement of steam locomotives [2-10-0 Decapod](https://en.wikipedia.org/wiki/2-10-0) 
 * In Futurerama, the [Decapodians](https://en.wikipedia.org/wiki/Zoidberg#The_Decapodians) are a race of aliens who arrived on Earth before the 31st century 
 
 Summing up, we expect the project Decapod to orchestrate multiple applicaitons in a very flexbile arrangement. 
