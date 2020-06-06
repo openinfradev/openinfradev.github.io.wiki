@@ -1,5 +1,6 @@
   * Projects 
     * [TACO](./TACO-Intro)
+      * [tacoplay] (./tacoplay)
     * [DECAPOD](./Decapod-Intro)
       * [PoC History](./Decapod-PoC-History)
   * [Project Launchign WG](./Project-Launching-WG)
