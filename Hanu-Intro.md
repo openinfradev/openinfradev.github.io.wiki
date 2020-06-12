@@ -1,4 +1,4 @@
-# HANU Projects 
+# HANU Project
 
 ## Meaning of HANU
 HANU is an abbreviation of Korean "**함**께 **나**누기", which means `sharing together` in English. 
