@@ -5,6 +5,9 @@
 1. 유용성 검토
 1. 리소스 확보
 1. 프로젝트 이름 결정
+   * https://github.com/openinfradev/openinfradev.github.io/wiki/Hanu-Intro
+      * https://github.com/openinfradev/openinfradev.github.io/wiki/TACO-Intro
+      * https://github.com/openinfradev/openinfradev.github.io/wiki/Decapod-Intro
 1. 오픈소스 라이선스 결정
    * Apache License 2.0 
 1. 공개할 코드 준비
