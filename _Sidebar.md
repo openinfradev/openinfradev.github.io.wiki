@@ -1,4 +1,4 @@
-  * Projects 
+  * [HANU Projects](./Hanu-Intro)
     * [TACO](./TACO-Intro)
       * [tacoplay](./tacoplay)
       * [tacoctl](./tacoctl)
