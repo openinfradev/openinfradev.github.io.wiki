@@ -33,6 +33,7 @@ _FYI, use kustomize++ because of inline value override._
 
 ### Cons 
 * Kustomize++ is a PoC project of Airship. We found out it was difficult to sync with Kustomize upstream code. 
+  * (Update) To address "Cons", SKT has started Kustomize plugin development (https://github.com/openinfradev/kustomize-helm-transformer)
 
 ### Next step 
 * Inline value transformer feature seems to be possible to implements as a  kustomize plugin. 
