@@ -13,6 +13,7 @@ Summing up, we expect the project Decapod to orchestrate multiple applicaitons i
 ### Sub Projects 
 * [Decapod-flow](https://github.com/openinfradev/decapod-flow)
 * [Decapod-yaml](https://github.com/openinfradev/decapod-yaml)
+* [Helm Transformer](https://github.com/openinfradev/kustomize-helm-transformer)
 
 ### Releated Projects 
 * [Argo Workflow](https://github.com/argoproj/argo) 
