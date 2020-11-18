@@ -1,7 +1,7 @@
 Welcome to the openinfradev.github.io wiki!
 
 
-* [HANU Projects](./Hanu-Intro) 
+* [HA.NU Projects](./Hanu-Intro) 
   * [TACO](./TACO-Intro)
     * [tacoplay](./tacoplay)
     * [tacoctl](./tacoctl)
